@@ -12,7 +12,9 @@ return new class extends Migration
         //   id, name (string), price (decimal/float), stock (integer), timestamps
         Schema::create('items', function (Blueprint $table) {
             $table->id();
-            // TODO: add name, price, stock
+            $table->string('name');
+            $table->float('price');
+            $table->integer('stock')->default(0);
             $table->timestamps();
         });
     }
